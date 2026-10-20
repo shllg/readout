@@ -1,2 +1,4 @@
 .DS_Store
 *.swp
+# Machine-local MCP client config
+.mcp.json
