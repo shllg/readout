@@ -1,5 +1,9 @@
 # readout
 
+> **Retired.** readout is no longer maintained, and this repository is archived (2026-12-08).
+> Its successor is [recense](https://github.com/shllg/recense): `recense publish <file>` covers
+> the same job.
+
 Publish a file or a folder from the command line and get a URL back. Open the URL on your phone,
 sign in once, and read the page. Markdown is rendered, Mermaid diagrams included.
 
